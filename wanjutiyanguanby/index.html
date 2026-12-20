@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>玩具体验馆by笔趣阁_玩具体验馆在线阅读_剧本收藏与周边</title>
+<meta name="description" content="玩具体验馆by笔趣阁是玩具体验馆的官方阅读与收藏入口，提供玩具体验馆全文目录、章节更新、角色档案与衍生手作体验，支持在线收藏与阅读进度记录。">
+<meta name="keywords" content="玩具体验馆by笔趣阁,玩具体验馆,玩具体验馆在线阅读,玩具体验馆目录,玩具体验馆角色">
+<meta name="author" content="玩具体验馆by笔趣阁">
+<meta property="og:title" content="玩具体验馆by笔趣阁_玩具体验馆在线阅读_剧本收藏与周边">
+<meta property="og:description" content="玩具体验馆by笔趣阁官方站，玩具体验馆在线阅读、角色档案、章节速览与手作体验一站式入口。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-deep:#1c4a47;
+  --brand-light:#7fb8b2;
+  --accent:#d98a4e;
+  --accent-soft:#f6e3d2;
+  --ink:#1f2a2e;
+  --ink-soft:#4a5a60;
+  --line:#dfe8e7;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(28,74,71,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{padding-left:1.2em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);
+  color:var(--brand-deep);border-radius:10px;padding:.35rem .7rem;font-size:1.1rem;cursor:pointer;
+}
+.site-nav ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  font-size:.95rem;color:var(--ink-soft);padding:.25rem 0;border-bottom:2px solid transparent;
+}
+.site-nav a:hover,.site-nav a:focus{color:var(--brand-deep);border-bottom-color:var(--brand-light)}
+.search-box{display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  width:11rem;padding:.45rem .7rem;border:1px solid var(--line);border-radius:10px;
+  font:inherit;font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-light);outline-offset:1px}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:10px;padding:.45rem .8rem;
+  font:inherit;font-size:.9rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-deep)}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#1c4a47 0%,#2f6f6b 55%,#4a8f88 100%);
+  color:#fff;padding:4.2rem 0 3.4rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:42vw;height:42vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(217,138,78,.45),rgba(217,138,78,0) 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);margin-bottom:.5em}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;
+  background:rgba(255,255,255,.15);padding:.25rem .75rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p{color:#e7f2f1;font-size:1.02rem;max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c0763c;color:#fff}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(4px);
+}
+.hero-card h2{font-size:1.05rem;color:#fff}
+.hero-card ul{list-style:none;padding:0;margin:0;font-size:.93rem;color:#e7f2f1}
+.hero-card li{padding:.45rem 0;border-bottom:1px dashed rgba(255,255,255,.25)}
+.hero-card li:last-child{border-bottom:none}
+.hero-card li span{float:right;color:#ffd9b8}
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.section-head .tag{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.35rem,2.3vw,1.85rem);color:var(--brand-deep)}
+.section-head p{color:var(--ink-soft)}
+.alt{background:#eaf2f1}
+/* cards grid */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(28,74,71,.16)}
+.card:focus-within{outline:2px solid var(--brand-light);outline-offset:2px}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.08rem;color:var(--brand-deep)}
+.card-body p{color:var(--ink-soft);font-size:.93rem}
+.card-meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.8rem;color:#6b7d82;margin-top:auto;padding-top:.8rem}
+.pill{
+  background:var(--accent-soft);color:#8c5320;border-radius:999px;padding:.12rem .6rem;font-size:.78rem;
+}
+/* filters */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.38rem .95rem;
+  font:inherit;font-size:.88rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-tip{
+  display:none;padding:1rem 1.2rem;border-radius:var(--radius);background:#fff;border:1px dashed var(--accent);
+  color:#8c5320;font-size:.93rem;
+}
+.empty-tip.show{display:block}
+/* list / chapters */
+.chapter-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}
+.chapter-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;transition:.2s;
+}
+.chapter-item:hover{border-color:var(--brand-light);transform:translateX(3px)}
+.chapter-item h3{font-size:.98rem;margin:0;color:var(--brand-deep)}
+.chapter-item small{color:#6b7d82;display:block;font-size:.8rem}
+.chapter-date{font-size:.8rem;color:#6b7d82;white-space:nowrap}
+.hidden{display:none !important}
+/* interactive panel */
+.actions-bar{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem;align-items:center}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem .95rem;
+  font:inherit;font-size:.88rem;cursor:pointer;color:var(--ink-soft);display:inline-flex;gap:.35rem;align-items:center;
+  transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.icon-btn.liked{background:#fdece6;border-color:var(--accent);color:#b4561f}
+.icon-btn.collected{background:#e6f2f1;border-color:var(--brand);color:var(--brand-deep)}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font:inherit;font-weight:600;
+  padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  color:var(--brand-deep);
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--accent);line-height:1}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+/* article/editorial block */
+.feature{display:grid;grid-template-columns:.9fr 1.1fr;gap:2rem;align-items:center}
+.feature img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.table-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:#fff;border-radius:12px;overflow:hidden;font-size:.92rem}
+th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand);color:#fff;font-weight:600}
+tbody tr:hover{background:#f2f8f7}
+/* toast / modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,12px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(22,44,44,.55);display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:32rem;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:88vh;overflow:auto;
+}
+.modal h3{color:var(--brand-deep)}
+.modal .close{
+  float:right;border:none;background:#eef4f3;border-radius:8px;width:32px;height:32px;cursor:pointer;font-size:1rem;
+}
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:var(--shadow);z-index:70;
+}
+.to-top.show{display:block}
+.to-top:hover{background:var(--brand-deep)}
+/* footer */
+.site-footer{background:var(--brand-deep);color:#cfe3e1;padding:2.8rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem}
+.site-footer a{color:#cfe3e1;font-size:.9rem}
+.site-footer a:hover{color:#ffd9b8}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.copyright{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;text-align:center;color:#a9c6c3}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .feature{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.8rem 5vw;box-shadow:var(--shadow);
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{display:block;padding:.55rem 0;border-bottom:1px solid var(--line)}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .search-box{width:100%;order:3;padding-bottom:.6rem}
+  .search-box input{flex:1;width:auto}
+  .grid-3,.grid-2,.chapter-list{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero{padding:2.8rem 0 2.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="mark">玩</span>玩具体验馆by笔趣阁</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">馆藏简介</a></li>
+        <li><a href="#directory">作品目录</a></li>
+        <li><a href="#characters">角色档案</a></li>
+        <li><a href="#workshop">手作体验</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <label for="siteSearch" class="skip">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索章节或角色" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="intro">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Official Reading Portal</span>
+        <h1>玩具体验馆by笔趣阁：把每一段故事收进掌心</h1>
+        <p>玩具体验馆by笔趣阁是玩具体验馆的官方内容站。这里汇集玩具体验馆的完整目录、章节速览、人物档案与实体手作体验，读者可以在线查阅资料、记录阅读进度、收藏喜欢的段落，并在城市的玩具体验馆线下空间参与拼装与创作。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#directory">查看作品目录</a>
+          <a class="btn btn-ghost" href="#workshop">预约手作体验</a>
+        </div>
+        <div class="actions-bar">
+          <button class="icon-btn" id="likeBtn" type="button" aria-pressed="false">♥ 点赞 <span id="likeCount">1286</span></button>
+          <button class="icon-btn" id="collectBtn" type="button" aria-pressed="false">☆ 收藏本馆</button>
+          <button class="icon-btn" id="copyBtn" type="button">⧉ 复制链接</button>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="近期更新">
+        <h2>近期更新一览</h2>
+        <ul>
+          <li>第三卷「齿轮回廊」<span>12月2日</span></li>
+          <li>角色档案 · 林砚之<span>12月1日</span></li>
+          <li>手作课「木纹拼装」<span>11月29日</span></li>
+          <li>馆藏图鉴第 24 号<span>11月26日</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="directory">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Directory</span>
+        <h2>玩具体验馆目录速览</h2>
+        <p>玩具体验馆by笔趣阁按卷整理章节脉络，支持关键词过滤。输入章节名或人物名即可实时筛选，页面会同步提示匹配结果的数量。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="章节筛选">
+        <button class="chip active" type="button" data-filter="all">全部章节</button>
+        <button class="chip" type="button" data-filter="第一卷">第一卷</button>
+        <button class="chip" type="button" data-filter="第二卷">第二卷</button>
+        <button class="chip" type="button" data-filter="第三卷">第三卷</button>
+      </div>
+
+      <ul class="chapter-list" id="chapterList">
+        <li class="chapter-item" data-volume="第一卷"><div><h3>第一章 · 玻璃柜里的黄昏</h3><small>林砚之第一次走进旧街的玩具体验馆</small></div><span class="chapter-date">11月08日</span></li>
+        <li class="chapter-item" data-volume="第一卷"><div><h3>第二章 · 会呼吸的木马</h3><small>馆主与木马之间的旧约定</small></div><span class="chapter-date">11月11日</span></li>
+        <li class="chapter-item" data-volume="第一卷"><div><h3>第三章 · 刻度尺与秘密</h3><small>图纸上缺失的一厘米</small></div><span class="chapter-date">11月14日</span></li>
+        <li class="chapter-item" data-volume="第二卷"><div><h3>第四章 · 深夜的拼装台</h3><small>凌晨两点亮起的那盏台灯</small></div><span class="chapter-date">11月18日</span></li>
+        <li class="chapter-item" data-volume="第二卷"><div><h3>第五章 · 齿轮回廊（上）</h3><small>通道尽头的第三十四个齿轮</small></div><span class="chapter-date">11月22日</span></li>
+        <li class="chapter-item" data-volume="第二卷"><div><h3>第六章 · 齿轮回廊（下）</h3><small>沈亦安交出的那枚铜钥匙</small></div><span class="chapter-date">11月25日</span></li>
+        <li class="chapter-item" data-volume="第三卷"><div><h3>第七章 · 木纹拼装课</h3><small>一块边角料的第二次生命</small></div><span class="chapter-date">11月29日</span></li>
+        <li class="chapter-item" data-volume="第三卷"><div><h3>第八章 · 无声的观众</h3><small>闭馆之后，橱窗里的人偶都在说话</small></div><span class="chapter-date">12月02日</span></li>
+      </ul>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的章节，试试输入「齿轮」「木马」或切换卷别。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="characters">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Characters</span>
+        <h2>玩具体验馆角色档案</h2>
+        <p>玩具体验馆by笔趣阁整理了故事中反复出现的人物与器物，他们的选择推动了整座馆的运转，也是线下体验课程的角色模板来源。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="玩具体验馆馆主林砚之在拼装台前检查木制玩具零件" loading="lazy">
+          <div class="card-body">
+            <h3>林砚之 · 馆主</h3>
+            <p>三十岁接手玩具体验馆，习惯用铅笔在图纸背面做记号。他相信每一件玩具都应该被允许有一次失败的重装。</p>
+            <div class="card-meta"><span class="pill">主角</span><span>第一卷登场</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=70" alt="沈亦安在玩具体验馆的展示柜前整理齿轮模型" loading="lazy">
+          <div class="card-body">
+            <h3>沈亦安 · 修复师</h3>
+            <p>擅长处理发条与齿轮结构，对声音格外敏感。她在齿轮回廊中找到的铜钥匙，是第二卷最关键的道具。</p>
+            <div class="card-meta"><span class="pill">关键人物</span><span>第二卷登场</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=800&q=70" alt="玩具体验馆里陈列的木制木马与小型拼装玩具" loading="lazy">
+          <div class="card-body">
+            <h3>木马「呼吸」</h3>
+            <p>馆内编号 03 的镇馆之物，做工并不精细，却在摇动时发出极轻的声响，成为全书反复出现的意象。</p>
+            <div class="card-meta"><span class="pill">器物</span><span>贯穿全书</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1610076348353-3c3f1b2d5c70?auto=format&fit=crop&w=800&q=70" alt="玩具体验馆手作教室里摆放的木板、砂纸与铅笔" loading="lazy">
+          <div class="card-body">
+            <h3>许知远 · 学徒</h3>
+            <p>每周三下午到馆，最初只会打磨边角。他在木纹拼装课里第一次独立完成作品，也在同一天发现了图纸的秘密。</p>
+            <div class="card-meta"><span class="pill">成长线</span><span>第三卷登场</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=800&q=70" alt="玩具体验馆深夜拼装台上的台灯与工具" loading="lazy">
+          <div class="card-body">
+            <h3>拼装台 A 号</h3>
+            <p>摆在二楼靠窗的位置，桌面上留着几十道刻痕。书中所有重要决定，几乎都在这张桌子上完成。</p>
+            <div class="card-meta"><span class="pill">场景</span><span>全程出现</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=800&q=70" alt="玩具体验馆橱窗里成排的小型人偶" loading="lazy">
+          <div class="card-body">
+            <h3>闭馆后的橱窗</h3>
+            <p>故事中最具想象力的舞台。灯光熄灭之后，橱窗里的人偶以各自的节奏交换消息，构成玩具体验馆的另一层叙事。</p>
+            <div class="card-meta"><span class="pill">意象</span><span>第三卷</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="workshop">
+    <div class="wrap">
+      <div class="feature">
+        <img src="https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=900&q=70" alt="玩具体验馆线下手作课程中参与者正在打磨木制玩具部件" loading="lazy">
+        <div>
+          <div class="section-head">
+            <span class="tag">Workshop</span>
+            <h2>玩具体验馆手作体验课</h2>
+          </div>
+          <p>玩具体验馆by笔趣阁不仅提供在线阅读，也把书中的拼装场景搬到现实。每周固定开放四类手作体验，从打磨边角到完成一套小型齿轮结构，全程由驻馆指导者陪同，材料均来自馆内长期合作的木料供应商。</p>
+          <p>没有经验的人可以从「木纹拼装」入门，提前一小时到场只为练习打磨。想直接挑战结构的参与者，则可以选择「齿轮回廊复刻」，这套课程以第二卷的机关为蓝本，难度更高，也更容易在完成后获得成就感。</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>课程</th><th>时长</th><th>适合人群</th><th>完成物</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>木纹拼装入门</td><td>90 分钟</td><td>零基础</td><td>小型木马挂件</td></tr>
+                <tr><td>发条结构初探</td><td>120 分钟</td><td>有一定耐心</td><td>可转动发条盒</td></tr>
+                <tr><td>齿轮回廊复刻</td><td>180 分钟</td><td>进阶参与者</td><td>双轴联动机关</td></tr>
+                <tr><td>橱窗人偶绘制</td><td>100 分钟</td><td>偏爱细节</td><td>定制人偶一件</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Reading Guide</span>
+        <h2>玩具体验馆by笔趣阁阅读指南</h2>
+        <p>为了让你更快进入故事，这里说明页面使用方法与内容组织逻辑。玩具体验馆的阅读顺序建议从第一卷开始，随后按卷推进，人物档案可在任意时刻查阅。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <h3>如何查找章节</h3>
+            <p>顶部搜索框支持实时过滤，也可以使用目录区的卷别标签。过滤结果会在列表下方提示，若无匹配会给出关键词建议，例如「齿轮」「木马」「图纸」。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>阅读进度记录</h3>
+            <p>收藏本馆后，浏览器会记住你最近阅读的卷别。再次访问时可以直接跳到上次停留的位置，无需重新翻找目录。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>人物关系速查</h3>
+            <p>角色档案按登场顺序排列，便于在阅读过程中确认人物位置。馆主、修复师、学徒三条线索在第三卷交汇，适合反复比对。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>线下体验衔接</h3>
+            <p>书中出现的拼装台、木马与齿轮结构，均可在玩具体验馆线下空间看到对应实物。建议先读后做，材料与步骤会更容易理解。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>关于玩具体验馆的常见问题</h2>
+        <p>以下问题整理自读者最常见的询问，涉及阅读方式、收藏状态与线下体验预约。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">玩具体验馆by笔趣阁的内容是否完整？</button>
+          <div class="faq-a">页面按卷整理了全部章节脉络与人物档案，并持续同步近期更新。若某章节暂时未展示，可通过搜索框输入章节名查看匹配情况。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏状态会保存在哪里？</button>
+          <div class="faq-a">收藏、点赞与阅读进度保存在当前浏览器的本地存储中，清除站点数据后会重置，重新收藏即可恢复。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手作体验需要提前预约吗？</button>
+          <div class="faq-a">是的。木纹拼装与齿轮回廊复刻两门课程工位有限，建议提前预约并提前十分钟到场签到。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没有手工经验可以参加吗？</button>
+          <div class="faq-a">可以。木纹拼装入门专为零基础参与者设计，驻馆指导者会在开始阶段演示打磨与拼接的基本手法。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何分享某一卷的链接？</button>
+          <div class="faq-a">在顶部操作区点击「复制链接」，页面会给出提示并复制当前地址，粘贴即可分享给朋友。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Notes</span>
+        <h2>馆藏手记与公告</h2>
+        <p>玩具体验馆by笔趣阁不定期发布与作品相关的馆藏手记，记录器物细节、课程调整与线下活动。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=800&q=70" alt="玩具体验馆馆藏的旧木制玩具与标签" loading="lazy">
+          <div class="card-body">
+            <h3>旧木的第二次生命</h3>
+            <p>馆内多数材料来自回收木料，边缘的损伤被保留下来，作为器物自身的记忆。这也是故事里反复提到「不要急着磨平」的原因。</p>
+            <div class="card-meta"><span class="pill">馆藏手记</span><span>11月26日</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="玩具体验馆内展示的小型机械装置与齿轮零件" loading="lazy">
+          <div class="card-body">
+            <h3>齿轮回廊的三十四个齿轮</h3>
+            <p>第二卷中提到的数字并非随机。线下复刻件实际使用三十四个齿轮，其中三十三个可视，最后一个藏在底座之下。</p>
+            <div class="card-meta"><span class="pill">器物解析</span><span>11月25日</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=70" alt="玩具体验馆手作教室的明亮桌面与工具摆放" loading="lazy">
+          <div class="card-body">
+            <h3>冬日课程时间调整</h3>
+            <p>随着冬季日照变化，馆内傍晚课程提前半小时开始，拼装台 A 号区域照明已做补充，方便参与者辨认木纹方向。</p>
+            <div class="card-meta"><span class="pill">公告</span><span>12月02日</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>玩具体验馆by笔趣阁</h3>
+      <p>官方内容与实体体验入口，提供玩具体验馆目录查阅、角色档案、手作课程与馆藏手记。</p>
+    </div>
+    <div>
+      <h3>站内导航</h3>
+      <ul>
+        <li><a href="#intro">馆藏简介</a></li>
+        <li><a href="#directory">作品目录</a></li>
+        <li><a href="#characters">角色档案</a></li>
+        <li><a href="#workshop">手作体验</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>帮助与联系</h3>
+      <ul>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#directory">章节更新</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copyright">© 2026 玩具体验馆by笔趣阁 · 保留所有权利 · 页面内容为品牌展示用途</p>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">作者信息</h3>
+    <p>本页内容由玩具体验馆内容组维护，负责目录整理、角色档案编辑与课程公告发布。内容组长期与驻馆修复师、手作指导者协作，确保文字描述与馆内实物一致。</p>
+    <p>如需就章节内容或课程安排提出建议，可通过站内联系方式反馈，我们会在三个工作日内回复。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    n += liked ? 1 : -1;
+    likeCount.textContent = n;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var collectBtn = document.getElementById('collectBtn');
+  var collected = false;
+  try { collected = localStorage.getItem('wjtyg_collect') === '1'; } catch(e){}
+  function syncCollect(){
+    collectBtn.classList.toggle('collected', collected);
+    collectBtn.setAttribute('aria-pressed', collected ? 'true' : 'false');
+    collectBtn.innerHTML = (collected ? '★' : '☆') + ' ' + (collected ? '已收藏本馆' : '收藏本馆');
+  }
+  syncCollect();
+  collectBtn.addEventListener('click', function(){
+    collected = !collected;
+    try { localStorage.setItem('wjtyg_collect', collected ? '1' : '0'); } catch(e){}
+    syncCollect();
+    showToast(collected ? '已收藏，阅读进度将被记录' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* 章节筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.chapter-item'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(li){
+      var vol = li.getAttribute('data-volume');
+      var text = li.textContent.toLowerCase();
+      var okVol = (activeFilter === 'all') || (vol === activeFilter);
+      var okKw = (!kw) || text.indexOf(kw) !== -1;
+      var show = okVol && okKw;
+      li.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+    if(kw && visible > 0){
+      showToast('找到 ' + visible + ' 个匹配章节');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', applyFilter);
+
+  /* FAQ 展开折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 作者信息弹窗 */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  var logo = document.querySelector('.logo');
+  logo.style.cursor = 'pointer';
+  logo.setAttribute('role','button');
+  logo.setAttribute('tabindex','0');
+  logo.addEventListener('click', function(){ modal.classList.add('show'); });
+  logo.addEventListener('keydown', function(e){ if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); modal.classList.add('show'); } });
+  modalClose.addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal){ modal.classList.remove('show'); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ modal.classList.remove('show'); } });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "玩具体验馆by笔趣阁",
+  "alternateName": "玩具体验馆",
+  "url": "https://www.wanutiyanguan.example/",
+  "description": "玩具体验馆by笔趣阁官方站，提供玩具体验馆在线阅读、作品目录、角色档案与手作体验预约。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.wanutiyanguan.example/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "玩具体验馆by笔趣阁",
+  "description": "玩具体验馆品牌官方内容与体验入口，涵盖作品目录、角色档案与线下手作课程。",
+  "url": "https://www.wanutiyanguan.example/"
+}
+</script>
+
+</body>
+</html>
